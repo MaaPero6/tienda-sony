@@ -2,6 +2,8 @@
 
 Tienda de productos PlayStation construida con **HTML, CSS y Bootstrap 5.3**, **sin una sola línea de JavaScript**. Es la práctica de la asignatura *Diseño de Interfaces Web* (2.º DAW, IES Kursaal).
 
+**Web publicada:** https://tienda.maapernet.com
+
 ![Portada](docs/portada.png)
 
 ## Qué se ha trabajado
