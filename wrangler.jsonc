@@ -1,0 +1,8 @@
+{
+  // Configuración mínima para publicar la web como sitio estático en Cloudflare.
+  "name": "tienda-sony",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./"
+  }
+}
