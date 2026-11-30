@@ -1,11 +1,8 @@
 {
   // Publicación como sitio estático en Cloudflare Workers.
-  // html_handling "none": sirve /producto.html tal cual, igual que en local,
-  // sin redirecciones a URLs sin extensión.
   "name": "tienda-sony",
   "compatibility_date": "2026-11-30",
   "assets": {
-    "directory": "./",
-    "html_handling": "none"
+    "directory": "./"
   }
 }
