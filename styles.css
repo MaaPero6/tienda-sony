@@ -363,3 +363,12 @@ tr:hover .miniatura-carrito {
     display: none;
   }
 }
+
+/* ---------- 14. Rejilla CSS propia (contenedores) ----------
+   Aquí no se usa la clase .row de Bootstrap, sino CSS Grid nativo:
+   display:grid + auto-fit crea tantas columnas como caben en el ancho. */
+.rejilla-faq {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+}
