@@ -17,10 +17,16 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- ══════════ LEYENDA ══════════
+         Los bloques de esta página están delimitados con comentarios
+         "INICIO: ..." y "FIN: ...". Pulsa Ctrl+F y busca "INICIO:" para
+         saltar de bloque en bloque sin perderte entre los <div>.
+         ═════════════════════════════════════════════════════════ -->
     <!-- ======== CABECERA (plantilla "headers" de Bootstrap) ========
          Sin JavaScript: la navegación son enlaces normales y siempre visible. -->
     <!-- sticky-top = la cabecera se queda pegada arriba al hacer scroll. -->
     <!--            bg-body = fondo del color del cuerpo; border-bottom = línea separadora. -->
+    <!-- ══════════ INICIO: CABECERA Y MENÚ ══════════ -->
     <header class="border-bottom bg-body sticky-top">
       <div class="container">
         <!-- d-flex = coloca los hijos en fila (flexbox). -->
@@ -48,6 +54,7 @@
         </header>
       </div>
     </header>
+    <!-- ══════════ FIN: CABECERA Y MENÚ ══════════ -->
     <!-- container = caja centrada con márgenes laterales automáticos (ancho máximo -->
     <!--          según el tamaño de pantalla). py-4 = relleno vertical. -->
     <main class="container py-4">
@@ -63,6 +70,7 @@
 
           <!-- Formulario con validación HTML: required, type, pattern y minlength.
                Sin JavaScript, el propio navegador comprueba los campos. -->
+          <!-- ══════════ INICIO: FORMULARIO DE CONTACTO ══════════ -->
           <form class="row g-3" action="contacto.html" method="get">
             <div class="col-md-6">
               <label for="c-nombre" class="form-label">Nombre</label>
@@ -98,11 +106,13 @@
               <button class="btn btn-primary btn-lg" type="submit">Enviar mensaje</button>
             </div>
           </form>
+          <!-- ══════════ FIN: FORMULARIO DE CONTACTO ══════════ -->
         </div>
 
         <div class="col-lg-5">
           <!-- caja-resumen (CSS) añade borde y sombra. Dentro, una <dl> con "row": -->
           <!--                dt a la izquierda y dd a la derecha, como una ficha de datos. -->
+          <!-- ══════════ INICIO: DATOS DE CONTACTO ══════════ -->
           <div class="card caja-resumen">
             <div class="card-body">
               <h2 class="h5 mb-3">Datos de contacto</h2>
@@ -117,6 +127,7 @@
               </dl>
             </div>
           </div>
+          <!-- ══════════ FIN: DATOS DE CONTACTO ══════════ -->
 
           <div class="card caja-resumen mt-4">
             <div class="card-body">
@@ -133,6 +144,7 @@
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
+    <!-- ══════════ INICIO: PIE DE PÁGINA ══════════ -->
     <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
         <!-- gy-4 = separación vertical entre columnas cuando se apilan en móvil. -->
@@ -174,5 +186,6 @@
         <p class="small mb-0 pt-4">Práctica sin JavaScript: toda la interacción se resuelve con enlaces, formularios HTML y CSS.</p>
       </div>
     </footer>
+    <!-- ══════════ FIN: PIE DE PÁGINA ══════════ -->
   </body>
 </html>

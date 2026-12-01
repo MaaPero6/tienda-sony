@@ -19,6 +19,11 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- ══════════ LEYENDA ══════════
+         Los bloques de esta página están delimitados con comentarios
+         "INICIO: ..." y "FIN: ...". Pulsa Ctrl+F y busca "INICIO:" para
+         saltar de bloque en bloque sin perderte entre los <div>.
+         ═════════════════════════════════════════════════════════ -->
     <!-- ================= GUÍA RÁPIDA: DÓNDE TOCAR CADA COSA =================
          · Cambiar un precio .................. busca <span class="producto-precio">
          · Cambiar el nombre de un producto ... el <h3 class="card-title">
@@ -35,6 +40,7 @@
          Sin JavaScript: la navegación son enlaces normales y siempre visible. -->
     <!-- sticky-top = la cabecera se queda pegada arriba al hacer scroll. -->
     <!--            bg-body = fondo del color del cuerpo; border-bottom = línea separadora. -->
+    <!-- ══════════ INICIO: CABECERA Y MENÚ ══════════ -->
     <header class="border-bottom bg-body sticky-top">
       <div class="container">
         <!-- d-flex = coloca los hijos en fila (flexbox). -->
@@ -62,11 +68,13 @@
         </header>
       </div>
     </header>
+    <!-- ══════════ FIN: CABECERA Y MENÚ ══════════ -->
     <main>
       <!-- ======== PORTADA (plantilla "heroes" de Bootstrap) ======== -->
       <!-- id="inicio" → destino del enlace "Inicio" y del ScrollSpy. -->
       <!--              py-5 = relleno vertical grande. text-center = todo el texto centrado. -->
       <!--              .hero-tienda es una clase propia (degradado) definida en styles.css. -->
+      <!-- ══════════ INICIO: PORTADA (HERO) ══════════ -->
       <section class="hero-tienda py-5 text-center" id="inicio">
         <div class="container py-lg-4">
           <p class="mb-3"><span class="badge text-bg-primary fs-6 fw-normal py-2 px-3">Envío gratis a partir de 50 €</span></p>
@@ -83,8 +91,10 @@
           </p>
         </div>
       </section>
+      <!-- ══════════ FIN: PORTADA (HERO) ══════════ -->
 
       <!-- ======== CATÁLOGO (plantilla "album" de Bootstrap) ======== -->
+      <!-- ══════════ INICIO: CATÁLOGO DE PRODUCTOS ══════════ -->
       <section class="py-5 bg-body-tertiary" id="productos">
         <div class="container">
           <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
@@ -101,6 +111,7 @@
             <!-- card = tarjeta de Bootstrap. h-100 = ocupa todo el alto de la columna, -->
             <!--                así todas las tarjetas de una fila quedan igualadas. -->
             <!--                shadow-sm = sombra suave. .product-card es clase propia (hover). -->
+            <!-- ══════════ INICIO: TARJETA DE PRODUCTO (modelo para copiar) ══════════ -->
             <article class="card product-card shadow-sm h-100">
               <!-- card-img-top = la imagen va arriba, a todo el ancho de la tarjeta. -->
               <!--                   loading="lazy" = el navegador solo la descarga cuando se acerca. -->
@@ -121,6 +132,7 @@
                 <a href="producto.html" class="btn btn-outline-primary w-100 mt-3">Ver producto</a>
               </div>
             </article>
+            <!-- ══════════ FIN: TARJETA DE PRODUCTO (modelo para copiar) ══════════ -->
           </div>
           <div class="col">
             <article class="card product-card shadow-sm h-100">
@@ -307,10 +319,12 @@
             </article>
           </div>
           </div>
+      <!-- ══════════ FIN: CATÁLOGO DE PRODUCTOS ══════════ -->
         </div>
       </section>
 
       <!-- ======== PREGUNTAS FRECUENTES: <details>, HTML puro (sin JS) ======== -->
+      <!-- ══════════ INICIO: PREGUNTAS FRECUENTES ══════════ -->
       <section class="py-5" id="dudas">
         <div class="container">
           <h2 class="fw-semibold mb-4">Preguntas frecuentes</h2>
@@ -340,9 +354,11 @@
           </div>
         </div>
       </section>
+      <!-- ══════════ FIN: PREGUNTAS FRECUENTES ══════════ -->
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
+    <!-- ══════════ INICIO: PIE DE PÁGINA ══════════ -->
     <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
         <div class="row gy-4">
@@ -382,5 +398,6 @@
         <p class="small mb-0 pt-4">Práctica sin JavaScript: toda la interacción se resuelve con enlaces, formularios HTML y CSS.</p>
       </div>
     </footer>
+    <!-- ══════════ FIN: PIE DE PÁGINA ══════════ -->
   </body>
 </html>

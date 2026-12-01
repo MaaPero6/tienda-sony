@@ -19,10 +19,16 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- ══════════ LEYENDA ══════════
+         Los bloques de esta página están delimitados con comentarios
+         "INICIO: ..." y "FIN: ...". Pulsa Ctrl+F y busca "INICIO:" para
+         saltar de bloque en bloque sin perderte entre los <div>.
+         ═════════════════════════════════════════════════════════ -->
     <!-- ======== CABECERA (plantilla "headers" de Bootstrap) ========
          Sin JavaScript: la navegación son enlaces normales y siempre visible. -->
     <!-- sticky-top = la cabecera se queda pegada arriba al hacer scroll. -->
     <!--            bg-body = fondo del color del cuerpo; border-bottom = línea separadora. -->
+    <!-- ══════════ INICIO: CABECERA Y MENÚ ══════════ -->
     <header class="border-bottom bg-body sticky-top">
       <div class="container">
         <!-- d-flex = coloca los hijos en fila (flexbox). -->
@@ -50,10 +56,12 @@
         </header>
       </div>
     </header>
+    <!-- ══════════ FIN: CABECERA Y MENÚ ══════════ -->
     <!-- container = caja centrada con márgenes laterales automáticos (ancho máximo -->
     <!--          según el tamaño de pantalla). py-4 = relleno vertical. -->
     <main class="container py-4">
       <!-- ======== DETALLE (plantilla "product" de Bootstrap) ======== -->
+      <!-- ══════════ INICIO: MIGAS DE PAN ══════════ -->
       <nav aria-label="migas de pan">
         <!-- breadcrumb = migas de pan: dónde estás dentro de la web. -->
         <ol class="breadcrumb">
@@ -62,8 +70,10 @@
           <li class="breadcrumb-item active" aria-current="page">PlayStation 5</li>
         </ol>
       </nav>
+      <!-- ══════════ FIN: MIGAS DE PAN ══════════ -->
 
       <div class="row g-5">
+        <!-- ══════════ INICIO: IMAGEN DEL PRODUCTO ══════════ -->
         <div class="col-md-6">
           <!-- card-img-top = la imagen va arriba, a todo el ancho de la tarjeta. -->
           <!--                   loading="lazy" = el navegador solo la descarga cuando se acerca. -->
@@ -72,6 +82,7 @@
           <!--            .foto-producto (CSS) fija proporción 1:1 y object-fit: contain. -->
           <img src="images/playstation5.jpg" class="img-fluid rounded-4 border foto-producto" alt="Consola PlayStation 5 sobre fondo blanco" width="700" height="700" />
         </div>
+        <!-- ══════════ FIN: IMAGEN DEL PRODUCTO ══════════ -->
         <div class="col-md-6">
           <span class="badge text-bg-primary mb-2">Nuevo</span>
           <h1 class="h2 fw-semibold">PlayStation 5</h1>
@@ -85,6 +96,7 @@
           <!-- Tabla de características (propiedades de tablas del temario) -->
           <!-- table = estilos de tabla de Bootstrap. table-sm = filas más compactas. -->
           <!--            .tabla-especificaciones es propia: anchura de la primera columna. -->
+          <!-- ══════════ INICIO: TABLA DE CARACTERÍSTICAS ══════════ -->
           <table class="table table-sm tabla-especificaciones">
             <!-- caption = título de la tabla. Se estiliza en CSS con caption-side: top. -->
             <caption>Características técnicas del modelo con lector de discos</caption>
@@ -100,10 +112,12 @@
               <tr><th scope="row">Incluye</th><td>Consola, mando DualSense, cable HDMI y base</td></tr>
             </tbody>
           </table>
+          <!-- ══════════ FIN: TABLA DE CARACTERÍSTICAS ══════════ -->
 
           <!-- Formulario HTML: la cantidad se elige con un select, sin JS -->
           <!-- action = página a la que va al pulsar el botón. method="get" pasa los datos -->
           <!--                en la URL (para una práctica va sobrado). Sin JS no hay otra forma. -->
+          <!-- ══════════ INICIO: FORMULARIO DE COMPRA ══════════ -->
           <form action="carrito.html" method="get" class="row g-2 align-items-end mt-4">
             <div class="col-4">
               <!-- for="cantidad" debe coincidir con el id del campo: así al pulsar el texto -->
@@ -119,6 +133,7 @@
               <a href="index.html#productos" class="btn btn-outline-secondary">Seguir mirando</a>
             </div>
           </form>
+          <!-- ══════════ FIN: FORMULARIO DE COMPRA ══════════ -->
 
           <ul class="list-unstyled small text-body-secondary mt-3 mb-0">
             <li>✓ Envío gratis a partir de 50 €</li>
@@ -129,6 +144,7 @@
       </div>
 
       <!-- ======== OPINIONES: blockquote y comillas, todo CSS ======== -->
+      <!-- ══════════ INICIO: OPINIONES DE CLIENTES ══════════ -->
       <section class="mt-5 resenas">
         <h2 class="h4 fw-semibold mb-3">Opiniones de los clientes</h2>
         <div class="row g-4">
@@ -152,8 +168,10 @@
           </div>
         </div>
       </section>
+      <!-- ══════════ FIN: OPINIONES DE CLIENTES ══════════ -->
 
       <!-- ======== RELACIONADOS: se reutiliza la plantilla "album" ======== -->
+      <!-- ══════════ INICIO: PRODUCTOS RELACIONADOS ══════════ -->
       <section class="mt-5">
         <h2 class="h4 fw-semibold mb-3">También te puede interesar</h2>
         <!-- LA REJILLA: 1 tarjeta por fila en móvil, 2 a partir de "small" (576 px) -->
@@ -199,9 +217,11 @@
           </div>
         </div>
       </section>
+      <!-- ══════════ FIN: PRODUCTOS RELACIONADOS ══════════ -->
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
+    <!-- ══════════ INICIO: PIE DE PÁGINA ══════════ -->
     <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
         <!-- gy-4 = separación vertical entre columnas cuando se apilan en móvil. -->
@@ -243,5 +263,6 @@
         <p class="small mb-0 pt-4">Práctica sin JavaScript: toda la interacción se resuelve con enlaces, formularios HTML y CSS.</p>
       </div>
     </footer>
+    <!-- ══════════ FIN: PIE DE PÁGINA ══════════ -->
   </body>
 </html>

@@ -17,10 +17,16 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- ══════════ LEYENDA ══════════
+         Los bloques de esta página están delimitados con comentarios
+         "INICIO: ..." y "FIN: ...". Pulsa Ctrl+F y busca "INICIO:" para
+         saltar de bloque en bloque sin perderte entre los <div>.
+         ═════════════════════════════════════════════════════════ -->
     <!-- ======== CABECERA (plantilla "headers" de Bootstrap) ========
          Sin JavaScript: la navegación son enlaces normales y siempre visible. -->
     <!-- sticky-top = la cabecera se queda pegada arriba al hacer scroll. -->
     <!--            bg-body = fondo del color del cuerpo; border-bottom = línea separadora. -->
+    <!-- ══════════ INICIO: CABECERA Y MENÚ ══════════ -->
     <header class="border-bottom bg-body sticky-top">
       <div class="container">
         <!-- d-flex = coloca los hijos en fila (flexbox). -->
@@ -48,10 +54,12 @@
         </header>
       </div>
     </header>
+    <!-- ══════════ FIN: CABECERA Y MENÚ ══════════ -->
     <!-- container = caja centrada con márgenes laterales automáticos (ancho máximo -->
     <!--          según el tamaño de pantalla). py-4 = relleno vertical. -->
     <main class="container py-4">
       <!-- ======== QUIÉNES SOMOS (plantilla "about" de Bootstrap) ======== -->
+      <!-- ══════════ INICIO: PRESENTACIÓN DEL EQUIPO ══════════ -->
       <div class="row g-5 align-items-center mb-5">
         <div class="col-lg-7">
           <p class="text-uppercase text-body-secondary mb-1">Quiénes somos</p>
@@ -81,7 +89,9 @@
           <img src="images/playstation5.jpg" class="img-fluid rounded-4 border foto-producto" alt="Consola PlayStation 5, imagen de presentación del proyecto" width="700" height="700" />
         </div>
       </div>
+      <!-- ══════════ FIN: PRESENTACIÓN DEL EQUIPO ══════════ -->
 
+      <!-- ══════════ INICIO: TARJETAS DE APORTACIONES ══════════ -->
       <div class="row g-4 mb-5">
         <div class="col-md-4">
           <article class="card h-100 caja-resumen">
@@ -117,6 +127,7 @@
           </article>
         </div>
       </div>
+      <!-- ══════════ FIN: TARJETAS DE APORTACIONES ══════════ -->
 
       <!-- Tabla de datos del equipo: refuerza el uso de tablas del temario -->
       <h2 class="h3 fw-semibold mb-3">El equipo</h2>
@@ -124,6 +135,7 @@
       <!--                     horizontal en lugar de romper el diseño. -->
       <div class="table-responsive">
         <!-- tabla-factura (CSS): bordes redondeados, filas cebra y total destacado. -->
+        <!-- ══════════ INICIO: TABLA DEL EQUIPO ══════════ -->
         <table class="table tabla-factura">
           <caption>Componentes del proyecto y tareas realizadas</caption>
           <thead>
@@ -135,10 +147,12 @@
             <tr><td>Ambos</td><td>Revisión</td><td>Pruebas en móvil y escritorio, accesibilidad y comentarios del código</td></tr>
           </tbody>
         </table>
+        <!-- ══════════ FIN: TABLA DEL EQUIPO ══════════ -->
       </div>
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
+    <!-- ══════════ INICIO: PIE DE PÁGINA ══════════ -->
     <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
         <!-- gy-4 = separación vertical entre columnas cuando se apilan en móvil. -->
@@ -180,5 +194,6 @@
         <p class="small mb-0 pt-4">Práctica sin JavaScript: toda la interacción se resuelve con enlaces, formularios HTML y CSS.</p>
       </div>
     </footer>
+    <!-- ══════════ FIN: PIE DE PÁGINA ══════════ -->
   </body>
 </html>

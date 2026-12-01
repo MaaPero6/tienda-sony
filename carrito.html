@@ -19,10 +19,16 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- ══════════ LEYENDA ══════════
+         Los bloques de esta página están delimitados con comentarios
+         "INICIO: ..." y "FIN: ...". Pulsa Ctrl+F y busca "INICIO:" para
+         saltar de bloque en bloque sin perderte entre los <div>.
+         ═════════════════════════════════════════════════════════ -->
     <!-- ======== CABECERA (plantilla "headers" de Bootstrap) ========
          Sin JavaScript: la navegación son enlaces normales y siempre visible. -->
     <!-- sticky-top = la cabecera se queda pegada arriba al hacer scroll. -->
     <!--            bg-body = fondo del color del cuerpo; border-bottom = línea separadora. -->
+    <!-- ══════════ INICIO: CABECERA Y MENÚ ══════════ -->
     <header class="border-bottom bg-body sticky-top">
       <div class="container">
         <!-- d-flex = coloca los hijos en fila (flexbox). -->
@@ -50,6 +56,7 @@
         </header>
       </div>
     </header>
+    <!-- ══════════ FIN: CABECERA Y MENÚ ══════════ -->
     <!-- container = caja centrada con márgenes laterales automáticos (ancho máximo -->
     <!--          según el tamaño de pantalla). py-4 = relleno vertical. -->
     <main class="container py-4">
@@ -66,6 +73,7 @@
             <!-- align-middle = centra verticalmente el contenido de las celdas. -->
             <!--                   La tabla tiene caption (título), thead (cabeceras), -->
             <!--                   tbody (datos) y tfoot (totales). -->
+            <!-- ══════════ INICIO: TABLA DEL CARRITO ══════════ -->
             <table class="table align-middle tabla-carrito">
               <caption>Artículos añadidos al carrito</caption>
               <thead>
@@ -120,6 +128,7 @@
                 <tr class="fila-total"><th scope="row" colspan="3" class="text-end">Total</th><td class="text-end">709,96 €</td></tr>
               </tfoot>
             </table>
+            <!-- ══════════ FIN: TABLA DEL CARRITO ══════════ -->
           </div>
           <a href="index.html#productos" class="btn btn-link px-0">&larr; Seguir comprando</a>
         </div>
@@ -127,6 +136,7 @@
         <div class="col-lg-4">
           <!-- caja-resumen (CSS) añade borde y sombra. Dentro, una <dl> con "row": -->
           <!--                dt a la izquierda y dd a la derecha, como una ficha de datos. -->
+          <!-- ══════════ INICIO: RESUMEN Y TOTAL ══════════ -->
           <div class="card caja-resumen">
             <div class="card-body">
               <!-- h5 = tamaño de titular 5 sobre una etiqueta h2: mantiene la jerarquía -->
@@ -142,11 +152,13 @@
               <p class="small text-body-secondary mt-3 mb-0">Al continuar aceptas las condiciones de la práctica.</p>
             </div>
           </div>
+          <!-- ══════════ FIN: RESUMEN Y TOTAL ══════════ -->
         </div>
       </div>
     </main>
 
     <!-- ======== PIE (plantilla "footers" de Bootstrap) ======== -->
+    <!-- ══════════ INICIO: PIE DE PÁGINA ══════════ -->
     <footer class="text-body-secondary py-5 border-top" id="contacto-pie">
       <div class="container">
         <div class="row gy-4">
@@ -186,5 +198,6 @@
         <p class="small mb-0 pt-4">Práctica sin JavaScript: toda la interacción se resuelve con enlaces, formularios HTML y CSS.</p>
       </div>
     </footer>
+    <!-- ══════════ FIN: PIE DE PÁGINA ══════════ -->
   </body>
 </html>
